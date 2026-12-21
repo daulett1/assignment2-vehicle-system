@@ -50,4 +50,4 @@ The screenshot shows the console output from Main, including vehicle info, engin
 ## Reflection
 In this assignment, inheritance made the code much easier to write because I didn't have to copy brand, year, and driver into Car, Motorcycle, and Truck. I just put them in Vehicle and used extends. Overriding startEngine() and stopEngine() let each vehicle print its own message, even when I put them all in the same Vehicle[] array.
 
-The hardest part for me was choosing between protected, private, and default access modifiers. At first I wasn't sure which one to use, so I made brand and year protected so subclasses can see them, and kept driver private so it can only be set with setDriver().
+The hardest part for me was choosing between protected, private, and default access modifiers. At first I wasn't sure which one to use, so I made brand and year protected so subclasses can see them, and kept driver private so it can only be set with setDriver()
