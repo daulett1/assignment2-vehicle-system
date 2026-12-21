@@ -48,4 +48,6 @@ java Main
 The screenshot shows the console output from Main, including vehicle info, engine start/stop messages for each vehicle type, and assigned driver details.
 
 ## Reflection
-In this assignment, I practiced creating an abstract parent class (Vehicle) and child classes (Car, Motorcycle, Truck) using extends. I also used setDriver() to connect a Driver object to a vehicle and a Vehicle[] array to call the same methods on different types of vehicles.
+In this assignment, inheritance made the code much easier to write because I didn't have to copy brand, year, and driver into Car, Motorcycle, and Truck. I just put them in Vehicle and used extends. Overriding startEngine() and stopEngine() let each vehicle print its own message, even when I put them all in the same Vehicle[] array.
+
+The hardest part for me was choosing between protected, private, and default access modifiers. At first I wasn't sure which one to use, so I made brand and year protected so subclasses can see them, and kept driver private so it can only be set with setDriver().
